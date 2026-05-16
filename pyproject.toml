@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-bot02"
+version = "0.1.0"
+description = "Binance Futures algorithmic trading bot — Python orchestration + Rust hot path"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28",
+    "websockets>=14",
+    "python-dotenv>=1",
+    "pyyaml>=6",
+]
+
+[tool.setuptools.packages.find]
+include = ["py_orchestrator*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

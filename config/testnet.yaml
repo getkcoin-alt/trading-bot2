@@ -1,0 +1,21 @@
+environment: testnet
+
+endpoints:
+  rest: https://testnet.binancefuture.com
+  ws_market: wss://stream.binancefuture.com/ws
+  ws_market_combined: wss://stream.binancefuture.com/stream
+  ws_api: wss://testnet.binancefuture.com/ws-fapi/v1
+
+trading:
+  symbols: [BTCUSDT]
+  leverage_cap: 1
+  recv_window_ms: 5000
+
+risk:
+  max_position_btc: 0.01
+  max_daily_drawdown_usdt: 100
+  circuit_breaker_seconds: 300
+
+logging:
+  level: INFO
+  format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"

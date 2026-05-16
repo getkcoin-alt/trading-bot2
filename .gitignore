@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+target/
+*.egg-info/
+node_modules/
+.DS_Store
